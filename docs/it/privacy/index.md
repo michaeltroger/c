@@ -20,7 +20,8 @@ Non abbiamo **alcun accesso** ai tuoi testi o ai dati di utilizzo.
 
 Cirillico Latino Traslitterare può opzionalmente copiare il testo convertito negli appunti del tuo dispositivo per maggiore comodità. Questa funzione è completamente locale e nessun dato degli appunti viene inviato a noi o a terze parti. Tieni presente che il testo presente negli appunti potrebbe essere accessibile ad altre app finché rimane lì.
 
-Poiché tutta l’elaborazione avviene localmente sul tuo dispositivo, **nessun dato personale viene raccolto o trattato** dallo sviluppatore ai sensi del GDPR dell’UE.
+Poiché i tuoi testi vengono elaborati interamente in locale sul tuo dispositivo, **non riceviamo da te testi, contenuti né dati di utilizzo**.  
+Trattiamo dati personali solo nei casi descritti di seguito: per gli acquisti in-app (informazioni sulle transazioni fornite da Google o Apple) e quando ci contatti via e-mail.
 
 ## Backup del dispositivo
 L’app salva le tue impostazioni, la cronologia delle conversioni e i preferiti esclusivamente in locale sul tuo dispositivo.  
@@ -37,7 +38,21 @@ Puoi disattivare i backup in qualsiasi momento nelle impostazioni del tuo dispos
 La nostra app può offrire acquisti in-app opzionali.  
 Tutte le transazioni vengono elaborate in modo sicuro tramite **Google Play Billing** o il **sistema di acquisti in-app di Apple**.  
 Non abbiamo accesso né raccogliamo o memorizziamo informazioni di pagamento personali come nome, numero di carta di credito o indirizzo di fatturazione.  
-Google e Apple ci forniscono solo identificativi di transazione anonimizzati e informazioni sullo stato (ad esempio conferma di acquisto o rimborso) per consentire l’erogazione dei contenuti acquistati.
+Google e Apple ci forniscono solo identificativi di transazione e informazioni sullo stato (ad esempio conferma di acquisto o rimborso) per consentire l’erogazione dei contenuti acquistati
+(base giuridica: art. 6, par. 1, lett. b) GDPR – esecuzione del contratto di acquisto).
 
 Per maggiori informazioni su come Google tratta i tuoi dati di pagamento, consulta la [Privacy Policy di Google](https://policies.google.com/privacy).  
 Per maggiori informazioni su come Apple tratta i tuoi dati di pagamento, consulta la [Privacy Policy di Apple](https://www.apple.com/legal/privacy/).
+
+## Contattarci
+Se ci contatti via e-mail, utilizziamo il tuo indirizzo e-mail e il contenuto del tuo messaggio esclusivamente per rispondere alla tua richiesta
+(base giuridica: art. 6, par. 1, lett. b) GDPR se la tua richiesta riguarda un acquisto, altrimenti art. 6, par. 1, lett. f) GDPR – il nostro legittimo interesse a rispondere alle richieste).
+Le nostre e-mail sono ospitate da mailbox.org (Heinlein Hosting GmbH, Berlino, Germania), che le tratta per nostro conto in qualità di responsabile del trattamento; al di fuori di ciò, non le trasmettiamo a terzi.
+Le cancelliamo una volta evasa la tua richiesta, a meno che obblighi legali di conservazione (ad esempio in materia fiscale o commerciale) o l’esigenza di accertare, esercitare o difendere un diritto in sede giudiziaria ne richiedano una conservazione più lunga.
+
+## I tuoi diritti
+Hai il diritto di accesso, rettifica, cancellazione e limitazione del trattamento dei tuoi dati personali, nonché il diritto alla portabilità dei dati (artt. 15–18 e 20 GDPR).
+Puoi opporti in qualsiasi momento al trattamento basato sul nostro legittimo interesse (art. 21 GDPR). Per esercitare questi diritti, scrivici all’indirizzo e-mail indicato sopra.
+
+Hai inoltre il diritto di proporre reclamo a un’autorità di controllo, in particolare nello Stato membro dell’UE in cui risiedi abitualmente.
+L’autorità competente nei nostri confronti è l’autorità austriaca per la protezione dei dati (Datenschutzbehörde, [www.dsb.gv.at](https://www.dsb.gv.at)).

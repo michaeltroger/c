@@ -20,7 +20,8 @@ No tenemos **ningún acceso** a tu texto ni a tus datos de uso.
 
 Cirílico Latino Transliterador puede copiar opcionalmente el texto convertido al portapapeles de tu dispositivo para mayor comodidad. Esta función es totalmente local y no se envían datos del portapapeles a nosotros ni a terceros. Ten en cuenta que el texto en el portapapeles puede ser accesible para otras aplicaciones mientras permanezca allí.
 
-Dado que todo el procesamiento se realiza localmente en tu dispositivo, **no se recopilan ni se tratan datos personales** por parte del desarrollador en el sentido del RGPD de la UE.
+Dado que tu texto se procesa íntegramente de forma local en tu dispositivo, **no recibimos de ti textos, contenidos ni datos de uso**.  
+Solo tratamos datos personales en los casos descritos a continuación: en las compras dentro de la app (información de transacciones de Google o Apple) y cuando nos contactas por correo electrónico.
 
 ## Copias de seguridad del dispositivo
 La aplicación guarda tus ajustes, tu historial de conversiones y tus favoritos únicamente de forma local en tu dispositivo.  
@@ -37,7 +38,21 @@ Puedes desactivar las copias de seguridad en cualquier momento en los ajustes de
 Nuestra aplicación puede ofrecer compras dentro de la app opcionales.  
 Todas las transacciones se procesan de forma segura a través de **Google Play Billing** o el **sistema de compras dentro de la app de Apple**.  
 No tenemos acceso ni recopilamos ni almacenamos información personal de pago como tu nombre, número de tarjeta de crédito o dirección de facturación.  
-Google y Apple solo nos proporcionan identificadores de transacción anonimizados e información de estado (por ejemplo, confirmación de compra o reembolso) para poder entregar el contenido adquirido.
+Google y Apple solo nos proporcionan identificadores de transacción e información de estado (por ejemplo, confirmación de compra o reembolso) para poder entregar el contenido adquirido
+(base jurídica: art. 6, apdo. 1, letra b) del RGPD – ejecución del contrato de compra).
 
 Para más información sobre cómo Google procesa tus datos de pago, consulta la [Política de Privacidad de Google](https://policies.google.com/privacy).  
 Para más información sobre cómo Apple procesa tus datos de pago, consulta la [Política de Privacidad de Apple](https://www.apple.com/legal/privacy/).
+
+## Contacto por correo electrónico
+Si nos contactas por correo electrónico, utilizamos tu dirección de correo y el contenido de tu mensaje únicamente para responder a tu consulta
+(base jurídica: art. 6, apdo. 1, letra b) del RGPD si tu consulta está relacionada con una compra; en caso contrario, art. 6, apdo. 1, letra f) del RGPD – nuestro interés legítimo en responder a las consultas).
+Nuestros correos electrónicos están alojados en mailbox.org (Heinlein Hosting GmbH, Berlín, Alemania), que los trata por cuenta nuestra como encargado del tratamiento; aparte de ello, no los cedemos a terceros.
+Los eliminamos una vez resuelta tu consulta, salvo que obligaciones legales de conservación (p. ej., en materia fiscal o mercantil) o la formulación, el ejercicio o la defensa de reclamaciones exijan conservarlos durante más tiempo.
+
+## Tus derechos
+Tienes derecho de acceso, rectificación, supresión y limitación del tratamiento de tus datos personales, así como derecho a la portabilidad de los datos (arts. 15 a 18 y 20 del RGPD).
+Puedes oponerte en cualquier momento al tratamiento basado en nuestro interés legítimo (art. 21 del RGPD). Para ejercer estos derechos, escríbenos a la dirección de correo electrónico indicada arriba.
+
+También tienes derecho a presentar una reclamación ante una autoridad de control, en particular en el Estado miembro de la UE en el que tengas tu residencia habitual.
+La autoridad competente respecto a nosotros es la Autoridad de Protección de Datos de Austria (Datenschutzbehörde, [www.dsb.gv.at](https://www.dsb.gv.at)).

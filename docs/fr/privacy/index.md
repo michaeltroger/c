@@ -20,7 +20,8 @@ Nous n’avons **aucun accès** à vos textes ou à vos données d’utilisation
 
 Cyrillique Latin Translittérer peut, de manière optionnelle, copier le texte converti dans le presse-papiers de votre appareil pour plus de commodité. Cette fonctionnalité est entièrement locale et aucune donnée du presse-papiers n’est transmise à nous ou à des tiers. Veuillez noter que le texte contenu dans le presse-papiers peut être accessible à d’autres applications tant qu’il y reste.
 
-Étant donné que tout le traitement s’effectue localement sur votre appareil, **aucune donnée personnelle n’est collectée ou traitée** par le développeur au sens du RGPD de l’UE.
+Puisque vos textes sont traités entièrement en local sur votre appareil, nous **ne recevons de votre part aucun texte, contenu ni donnée d’utilisation**.  
+Nous ne traitons des données personnelles que dans les cas décrits ci-dessous : lors d’achats intégrés (informations de transaction fournies par Google ou Apple) et lorsque vous nous contactez par e-mail.
 
 ## Sauvegardes de l’appareil
 L’application enregistre vos paramètres, votre historique de conversions et vos favoris uniquement en local sur votre appareil.  
@@ -37,7 +38,21 @@ Vous pouvez désactiver les sauvegardes à tout moment dans les réglages de vot
 Notre application peut proposer des achats intégrés facultatifs.  
 Toutes les transactions sont traitées de manière sécurisée via **Google Play Billing** ou le **système d’achats intégrés d’Apple**.  
 Nous n’avons pas accès aux informations de paiement personnelles telles que votre nom, votre numéro de carte bancaire ou votre adresse de facturation, et nous ne les collectons ni ne les stockons.  
-Google et Apple nous fournissent uniquement des identifiants de transaction anonymisés et des informations de statut (par exemple confirmation d’achat ou de remboursement) afin de fournir le contenu acheté.
+Google et Apple nous fournissent uniquement des identifiants de transaction et des informations de statut (par exemple confirmation d’achat ou de remboursement) afin de fournir le contenu acheté
+(base juridique : art. 6, par. 1, point b) du RGPD – exécution du contrat d’achat).
 
 Pour plus d’informations sur la manière dont Google traite vos données de paiement, veuillez consulter la [politique de confidentialité de Google](https://policies.google.com/privacy).  
 Pour plus d’informations sur la manière dont Apple traite vos données de paiement, veuillez consulter la [politique de confidentialité d’Apple](https://www.apple.com/legal/privacy/).
+
+## Nous contacter
+Si vous nous contactez par e-mail, nous utilisons votre adresse e-mail et le contenu de votre message uniquement pour répondre à votre demande
+(base juridique : art. 6, par. 1, point b) du RGPD si votre demande concerne un achat, sinon art. 6, par. 1, point f) du RGPD – notre intérêt légitime à répondre aux demandes).
+Nos e-mails sont hébergés par mailbox.org (Heinlein Hosting GmbH, Berlin, Allemagne), qui les traite pour notre compte en tant que sous-traitant ; en dehors de cela, nous ne les transmettons pas à des tiers.
+Nous les supprimons une fois votre demande traitée, sauf si des obligations légales de conservation (par exemple en droit fiscal ou commercial) ou la constatation, l’exercice ou la défense de droits en justice exigent de les conserver plus longtemps.
+
+## Vos droits
+Vous disposez d’un droit d’accès, de rectification, d’effacement et de limitation du traitement de vos données personnelles, ainsi que d’un droit à la portabilité des données (art. 15 à 18 et 20 du RGPD).
+Vous pouvez vous opposer à tout moment à un traitement fondé sur notre intérêt légitime (art. 21 du RGPD). Pour exercer ces droits, écrivez-nous à l’adresse e-mail indiquée ci-dessus.
+
+Vous avez également le droit d’introduire une réclamation auprès d’une autorité de contrôle, notamment dans l’État membre de l’UE de votre résidence habituelle.
+L’autorité compétente à notre égard est l’autorité autrichienne de protection des données (Datenschutzbehörde, [www.dsb.gv.at](https://www.dsb.gv.at)).

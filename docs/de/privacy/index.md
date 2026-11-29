@@ -20,7 +20,8 @@ Wir haben **keinen Zugriff** auf Ihre Texte oder Nutzungsdaten.
 
 Die App „Kyrillisch Latein Umwandler“ kann optional konvertierten Text zur Vereinfachung in die Zwischenablage Ihres Geräts kopieren. Diese Funktion ist vollständig lokal, und es werden keine Zwischenablagedaten an uns oder an Dritte gesendet. Bitte beachten Sie, dass Texte in der Zwischenablage möglicherweise für andere Apps zugänglich sind, solange sie dort gespeichert sind.
 
-Da die gesamte Verarbeitung lokal auf Ihrem Gerät erfolgt, werden **keine personenbezogenen Daten** im Sinne der EU-DSGVO durch den Entwickler erhoben oder verarbeitet.
+Da die gesamte Verarbeitung Ihrer Texte lokal auf Ihrem Gerät erfolgt, erhalten wir **keine Texte, Inhalte oder Nutzungsdaten** von Ihnen.  
+Personenbezogene Daten verarbeiten wir nur in den unten beschriebenen Fällen: bei In-App-Käufen (Transaktionsinformationen von Google bzw. Apple) und wenn Sie uns per E-Mail kontaktieren.
 
 ## Gerätesicherungen
 Die App speichert Ihre Einstellungen, Ihren Konvertierungsverlauf und Ihre Favoriten ausschließlich lokal auf Ihrem Gerät.  
@@ -37,7 +38,21 @@ Sie können Sicherungen jederzeit in den Einstellungen Ihres Geräts deaktiviere
 Unsere App kann optionale In-App-Käufe anbieten.  
 Alle Transaktionen werden sicher über **Google Play Billing** oder **Apples In-App-Kaufsystem** abgewickelt.  
 Wir haben keinen Zugriff auf personenbezogene Zahlungsdaten wie Name, Kreditkartennummer oder Rechnungsadresse und speichern diese auch nicht.  
-Google und Apple stellen uns lediglich anonymisierte Transaktionskennungen und Statusinformationen (z. B. Kauf- oder Rückerstätigungsbestätigungen) zur Verfügung, um die gekauften Inhalte bereitzustellen.
+Google und Apple stellen uns lediglich Transaktionskennungen und Statusinformationen (z. B. Bestätigung eines Kaufs oder einer Rückerstattung) zur Verfügung, um die gekauften Inhalte bereitzustellen
+(Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO – Erfüllung des Kaufvertrags).
 
 Weitere Informationen zur Verarbeitung Ihrer Zahlungsdaten durch Google finden Sie in der [Datenschutzerklärung von Google](https://policies.google.com/privacy).  
 Weitere Informationen zur Verarbeitung Ihrer Zahlungsdaten durch Apple finden Sie in der [Datenschutzerklärung von Apple](https://www.apple.com/legal/privacy/).
+
+## Kontaktaufnahme
+Wenn Sie uns per E-Mail kontaktieren, verwenden wir Ihre E-Mail-Adresse und den Inhalt Ihrer Nachricht ausschließlich zur Beantwortung Ihrer Anfrage
+(Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO, wenn sich Ihre Anfrage auf einen Kauf bezieht, ansonsten Art. 6 Abs. 1 lit. f DSGVO – unser berechtigtes Interesse an der Beantwortung von Anfragen).
+Unsere E-Mails werden bei mailbox.org (Heinlein Hosting GmbH, Berlin, Deutschland) gehostet, die sie in unserem Auftrag als Auftragsverarbeiter verarbeitet; darüber hinaus geben wir sie nicht an Dritte weiter.
+Wir löschen sie, sobald Ihre Anfrage erledigt ist, es sei denn, gesetzliche Aufbewahrungspflichten (z. B. nach Steuer- oder Unternehmensrecht) oder die Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen erfordern eine längere Aufbewahrung.
+
+## Ihre Rechte
+Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung Ihrer personenbezogenen Daten sowie auf Datenübertragbarkeit (Art. 15–18 und 20 DSGVO).
+Einer Verarbeitung, die auf unserem berechtigten Interesse beruht, können Sie jederzeit widersprechen (Art. 21 DSGVO). Um diese Rechte auszuüben, schreiben Sie uns an die oben genannte E-Mail-Adresse.
+
+Außerdem haben Sie das Recht, sich bei einer Aufsichtsbehörde zu beschweren, insbesondere in dem EU-Mitgliedstaat Ihres gewöhnlichen Aufenthalts.
+Für uns zuständig ist die österreichische Datenschutzbehörde ([www.dsb.gv.at](https://www.dsb.gv.at)).

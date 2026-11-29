@@ -20,7 +20,8 @@ We have **no access** to your text or usage data.
 
 Cyrillic Latin Transliterator may optionally copy converted text to your device’s clipboard for convenience. This feature is entirely local and no clipboard data is sent to us or any third party. Please note that text in your clipboard may be accessible to other apps while it remains there.
 
-Because all processing happens locally on your device, **no personal data is collected or processed** by the developer under the meaning of the EU GDPR.
+Because your text is processed entirely locally on your device, we receive **no text, content or usage data** from you.
+We only process personal data in the cases described below: for in-app purchases (transaction information from Google or Apple) and when you contact us by email.
 
 ## Device Backups
 The app saves your settings, conversion history and favorites only locally on your device.
@@ -37,7 +38,21 @@ You can turn off backups at any time in your device settings.
 Our app may offer optional in-app purchases.
 All transactions are processed securely through **Google Play Billing** or **Apple’s In‑App Purchase system**.
 We do not have access to, nor do we collect or store, any personal payment information such as your name, credit card number, or billing address.
-Google and Apple provide us only with anonymized transaction identifiers and status information (e.g., confirmation of purchase or refund) to deliver the purchased content.
+Google and Apple provide us only with transaction identifiers and status information (e.g., confirmation of purchase or refund) to deliver the purchased content
+(legal basis: Art. 6(1)(b) GDPR – performance of the purchase contract).
 
 For more information about how Google processes your payment data, please refer to [Google’s Privacy Policy](https://policies.google.com/privacy).
 For more information about how Apple processes your payment data, please refer to [Apple’s Privacy Policy](https://www.apple.com/legal/privacy/).
+
+## Contacting Us
+If you contact us by email, we use your email address and the content of your message only to answer your request
+(legal basis: Art. 6(1)(b) GDPR if your request relates to a purchase, otherwise Art. 6(1)(f) GDPR – our legitimate interest in answering inquiries).
+Our emails are hosted by mailbox.org (Heinlein Hosting GmbH, Berlin, Germany), which processes them on our behalf as a processor; apart from that, we do not pass them on to third parties.
+We delete them once your request has been resolved, unless statutory retention obligations (e.g. under tax or commercial law) or the establishment, exercise or defence of legal claims require us to keep them longer.
+
+## Your Rights
+You have the right to access, rectification, erasure and restriction of processing of your personal data, as well as the right to data portability (Art. 15–18 and 20 GDPR).
+You can object at any time to processing based on our legitimate interest (Art. 21 GDPR). To exercise these rights, write to us at the email address above.
+
+You also have the right to lodge a complaint with a supervisory authority, in particular in the EU member state of your habitual residence.
+The authority responsible for us is the Austrian Data Protection Authority (Datenschutzbehörde, [www.dsb.gv.at](https://www.dsb.gv.at)).
