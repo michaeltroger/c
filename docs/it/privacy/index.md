@@ -15,12 +15,18 @@ Austria
 
 ## Trattamento dei dati
 Cirillico Latino Traslitterare funziona **interamente sul tuo dispositivo**.  
-Tutti i testi inseriti e i risultati convertiti rimangono locali e **non vengono mai inviati** a noi né a terze parti.  
+Tutti i testi inseriti e i risultati convertiti rimangono locali. L’app stessa **non li invia mai** a noi né a terze parti (per i backup eseguiti dal sistema operativo del tuo dispositivo, vedi «Backup del dispositivo» più sotto).  
 Non abbiamo **alcun accesso** ai tuoi testi o ai dati di utilizzo.
 
 Cirillico Latino Traslitterare può opzionalmente copiare il testo convertito negli appunti del tuo dispositivo per maggiore comodità. Questa funzione è completamente locale e nessun dato degli appunti viene inviato a noi o a terze parti. Tieni presente che il testo presente negli appunti potrebbe essere accessibile ad altre app finché rimane lì.
 
 Poiché tutta l’elaborazione avviene localmente sul tuo dispositivo, **nessun dato personale viene raccolto o trattato** dallo sviluppatore ai sensi del GDPR dell’UE.
+
+## Backup del dispositivo
+L’app salva le tue impostazioni, la cronologia delle conversioni e i preferiti esclusivamente in locale sul tuo dispositivo.  
+Se hai attivato il backup di sistema del tuo dispositivo (ad esempio il backup di Google su Android o il backup di iCloud su iOS), il sistema operativo può includere questi dati nei tuoi backup, archiviarli presso Google o Apple e ripristinarli su un nuovo dispositivo.  
+L’app stessa non invia alcun dato a questo scopo. Questi backup sono gestiti da Google o Apple secondo le loro informative sulla privacy e noi non abbiamo **alcun accesso** ad essi.  
+Puoi disattivare i backup in qualsiasi momento nelle impostazioni del tuo dispositivo.
 
 ## Nessun account, nessuna pubblicità, nessun tracciamento
 - **Non è necessario un account**: Puoi usare Cirillico Latino Traslitterare senza registrarti né accedere.

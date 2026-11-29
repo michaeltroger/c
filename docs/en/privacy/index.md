@@ -15,12 +15,18 @@ Austria
 
 ## Data Processing
 Cyrillic Latin Transliterator operates **entirely on your device**.
-All text input and converted output remain local and are **never sent** to us or to any third party.
+All text input and converted output remain local. The app itself **never sends** them to us or to any third party (for backups made by your device's operating system, see “Device Backups” below).
 We have **no access** to your text or usage data.
 
 Cyrillic Latin Transliterator may optionally copy converted text to your device’s clipboard for convenience. This feature is entirely local and no clipboard data is sent to us or any third party. Please note that text in your clipboard may be accessible to other apps while it remains there.
 
 Because all processing happens locally on your device, **no personal data is collected or processed** by the developer under the meaning of the EU GDPR.
+
+## Device Backups
+The app saves your settings, conversion history and favorites only locally on your device.
+If you have enabled your device's system backup (e.g. Google backup on Android or iCloud Backup on iOS), the operating system may include this data in your backups, store it with Google or Apple, and restore it on a new device.
+The app itself does not send any data for this purpose. These backups are managed by Google or Apple under their own privacy policies, and we have **no access** to them.
+You can turn off backups at any time in your device settings.
 
 ## No Account, No Ads, No Tracking
 - **No account required**: You can use Cyrillic Latin Transliterator without signing up or logging in.

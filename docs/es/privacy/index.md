@@ -15,12 +15,18 @@ Austria
 
 ## Tratamiento de datos
 Cirílico Latino Transliterador funciona **completamente en tu dispositivo**.  
-Todo el texto introducido y los resultados convertidos permanecen localmente y **nunca se envían** a nosotros ni a terceros.  
+Todo el texto introducido y los resultados convertidos permanecen localmente. La propia aplicación **nunca los envía** a nosotros ni a terceros (sobre las copias de seguridad realizadas por el sistema operativo de tu dispositivo, consulta «Copias de seguridad del dispositivo» más abajo).  
 No tenemos **ningún acceso** a tu texto ni a tus datos de uso.
 
 Cirílico Latino Transliterador puede copiar opcionalmente el texto convertido al portapapeles de tu dispositivo para mayor comodidad. Esta función es totalmente local y no se envían datos del portapapeles a nosotros ni a terceros. Ten en cuenta que el texto en el portapapeles puede ser accesible para otras aplicaciones mientras permanezca allí.
 
 Dado que todo el procesamiento se realiza localmente en tu dispositivo, **no se recopilan ni se tratan datos personales** por parte del desarrollador en el sentido del RGPD de la UE.
+
+## Copias de seguridad del dispositivo
+La aplicación guarda tus ajustes, tu historial de conversiones y tus favoritos únicamente de forma local en tu dispositivo.  
+Si has activado la copia de seguridad del sistema de tu dispositivo (por ejemplo, la copia de seguridad de Google en Android o la copia de seguridad de iCloud en iOS), el sistema operativo puede incluir estos datos en tus copias de seguridad, almacenarlos en Google o Apple y restaurarlos en un dispositivo nuevo.  
+La propia aplicación no envía ningún dato con este fin. Estas copias de seguridad las gestionan Google o Apple conforme a sus propias políticas de privacidad, y no tenemos **ningún acceso** a ellas.  
+Puedes desactivar las copias de seguridad en cualquier momento en los ajustes de tu dispositivo.
 
 ## Sin cuenta, anuncios ni seguimiento
 - **No se necesita una cuenta**: Puedes usar Cirílico Latino Transliterador sin registrarte ni iniciar sesión.
