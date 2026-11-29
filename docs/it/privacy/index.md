@@ -24,7 +24,7 @@ Le copie contenute nei backup già creati non sono interessate; puoi gestirle ne
 Cirillico Latino Traslitterare può opzionalmente copiare il testo convertito negli appunti del tuo dispositivo per maggiore comodità. Questa funzione è completamente locale e nessun dato degli appunti viene inviato a noi o a terze parti. Tieni presente che il testo presente negli appunti potrebbe essere accessibile ad altre app finché rimane lì.
 
 Poiché i tuoi testi vengono elaborati interamente in locale sul tuo dispositivo, **non riceviamo da te testi, contenuti né dati di utilizzo**.  
-Trattiamo dati personali solo nei casi descritti di seguito: per gli acquisti in-app (informazioni sulle transazioni fornite da Google o Apple) e quando ci contatti via e-mail.
+Trattiamo dati personali solo quando ci contatti via e-mail.
 
 ## Backup del dispositivo {#backups}
 L’app salva le tue impostazioni, la cronologia delle conversioni e i preferiti esclusivamente in locale sul tuo dispositivo.  
@@ -44,8 +44,8 @@ Per maggiori informazioni su come Apple tratta i backup di iCloud, consulta la [
 La nostra app può offrire acquisti in-app opzionali.  
 Tutte le transazioni vengono elaborate in modo sicuro tramite **Google Play Billing** o il **sistema di acquisti in-app di Apple**.  
 Non abbiamo accesso né raccogliamo o memorizziamo informazioni di pagamento personali come nome, numero di carta di credito o indirizzo di fatturazione.  
-Google e Apple ci forniscono solo identificativi di transazione e informazioni sullo stato (ad esempio conferma di acquisto o rimborso) per consentire l’erogazione dei contenuti acquistati
-(base giuridica: art. 6, par. 1, lett. b) GDPR – esecuzione del contratto di acquisto).
+Il tuo acquisto viene verificato direttamente sul tuo dispositivo da Google Play o dall’App Store. L’app non ci invia alcuna informazione sull’acquisto e noi non ne memorizziamo nessuna.  
+I dati di acquisto sono trattati da Google e Apple secondo le loro informative sulla privacy; per richieste al riguardo, rivolgiti a loro.
 
 Per maggiori informazioni su come Google tratta i tuoi dati di pagamento, consulta la [Privacy Policy di Google](https://policies.google.com/privacy).  
 Per maggiori informazioni su come Apple tratta i tuoi dati di pagamento, consulta la [Privacy Policy di Apple](https://www.apple.com/legal/privacy/).

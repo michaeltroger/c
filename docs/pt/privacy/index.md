@@ -24,7 +24,7 @@ As cópias contidas em cópias de segurança já criadas não são afetadas; pod
 O Cirílico Latino Transliterador pode, opcionalmente, copiar o texto convertido para a área de transferência do seu dispositivo para maior comodidade. Esta funcionalidade é totalmente local e nenhum dado da área de transferência é enviado para nós ou para terceiros. Note que o texto presente na área de transferência pode estar acessível a outras aplicações enquanto ali permanecer.
 
 Como o seu texto é processado inteiramente de forma local no seu dispositivo, **não recebemos de si textos, conteúdos nem dados de utilização**.  
-Só tratamos dados pessoais nos casos descritos abaixo: em compras na aplicação (informações de transação fornecidas pelo Google ou pela Apple) e quando nos contacta por e-mail.
+Só tratamos dados pessoais quando nos contacta por e-mail.
 
 ## Cópias de segurança do dispositivo {#backups}
 A aplicação guarda as suas definições, o histórico de conversões e os favoritos apenas localmente no seu dispositivo.  
@@ -44,8 +44,8 @@ Para mais informações sobre como a Apple processa as cópias de segurança do 
 A nossa aplicação pode oferecer compras opcionais dentro da aplicação.  
 Todas as transações são processadas de forma segura através do **Google Play Billing** ou do **sistema de compras na aplicação da Apple**.  
 Não temos acesso, nem recolhemos ou armazenamos, quaisquer informações pessoais de pagamento, como nome, número do cartão de crédito ou endereço de faturação.  
-O Google e a Apple fornecem-nos apenas identificadores de transação e informações de estado (por exemplo, confirmação de compra ou reembolso) para permitir a disponibilização do conteúdo adquirido
-(fundamento jurídico: art. 6.º, n.º 1, alínea b), do RGPD – execução do contrato de compra).
+A sua compra é verificada diretamente no seu dispositivo pelo Google Play ou pela App Store. A aplicação não nos envia nenhuma informação de compra, e nós não armazenamos nenhuma.  
+Os dados de compra são tratados pelo Google e pela Apple de acordo com as suas próprias políticas de privacidade; para pedidos relacionados, contacte-os.
 
 Para mais informações sobre como o Google processa os seus dados de pagamento, consulte a [Política de Privacidade do Google](https://policies.google.com/privacy).  
 Para mais informações sobre como a Apple processa os seus dados de pagamento, consulte a [Política de Privacidade da Apple](https://www.apple.com/legal/privacy/).

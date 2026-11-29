@@ -24,7 +24,7 @@ Kopien in bereits erstellten Sicherungen sind davon nicht betroffen; diese könn
 Die App „Kyrillisch Latein Umwandler“ kann optional konvertierten Text zur Vereinfachung in die Zwischenablage Ihres Geräts kopieren. Diese Funktion ist vollständig lokal, und es werden keine Zwischenablagedaten an uns oder an Dritte gesendet. Bitte beachten Sie, dass Texte in der Zwischenablage möglicherweise für andere Apps zugänglich sind, solange sie dort gespeichert sind.
 
 Da die gesamte Verarbeitung Ihrer Texte lokal auf Ihrem Gerät erfolgt, erhalten wir **keine Texte, Inhalte oder Nutzungsdaten** von Ihnen.  
-Personenbezogene Daten verarbeiten wir nur in den unten beschriebenen Fällen: bei In-App-Käufen (Transaktionsinformationen von Google bzw. Apple) und wenn Sie uns per E-Mail kontaktieren.
+Personenbezogene Daten verarbeiten wir nur, wenn Sie uns per E-Mail kontaktieren.
 
 ## Gerätesicherungen {#backups}
 Die App speichert Ihre Einstellungen, Ihren Konvertierungsverlauf und Ihre Favoriten ausschließlich lokal auf Ihrem Gerät.  
@@ -44,8 +44,8 @@ Weitere Informationen zur Verarbeitung von iCloud-Backups durch Apple finden Sie
 Unsere App kann optionale In-App-Käufe anbieten.  
 Alle Transaktionen werden sicher über **Google Play Billing** oder **Apples In-App-Kaufsystem** abgewickelt.  
 Wir haben keinen Zugriff auf personenbezogene Zahlungsdaten wie Name, Kreditkartennummer oder Rechnungsadresse und speichern diese auch nicht.  
-Google und Apple stellen uns lediglich Transaktionskennungen und Statusinformationen (z. B. Bestätigung eines Kaufs oder einer Rückerstattung) zur Verfügung, um die gekauften Inhalte bereitzustellen
-(Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO – Erfüllung des Kaufvertrags).
+Ihr Kauf wird direkt auf Ihrem Gerät von Google Play bzw. dem App Store überprüft. Die App sendet keine Kaufinformationen an uns, und wir speichern keine.  
+Kaufdaten werden von Google und Apple nach deren eigenen Datenschutzbestimmungen verarbeitet; wenden Sie sich bei Anfragen dazu bitte an sie.
 
 Weitere Informationen zur Verarbeitung Ihrer Zahlungsdaten durch Google finden Sie in der [Datenschutzerklärung von Google](https://policies.google.com/privacy).  
 Weitere Informationen zur Verarbeitung Ihrer Zahlungsdaten durch Apple finden Sie in der [Datenschutzerklärung von Apple](https://www.apple.com/legal/privacy/).
