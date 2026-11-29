@@ -15,19 +15,25 @@ Austria
 
 ## Data Processing
 Cyrillic Latin Transliterator operates **entirely on your device**.
-All text input and converted output remain local. The app itself **never sends** them to us or to any third party (for backups made by your device's operating system, see “Device Backups” below).
+All text input and converted output remain local. The app itself **never sends** them to us or to any third party (for backups made by your device's operating system, see [Device Backups](#backups)).
 We have **no access** to your text or usage data.
+
+You can delete individual entries from your conversion history and remove favorites within the app at any time. Uninstalling the app deletes all data it has stored on your device.
+Copies contained in backups that have already been created are not affected; you can manage them in your device settings (e.g. your Google or iCloud backup settings).
 
 Cyrillic Latin Transliterator may optionally copy converted text to your device’s clipboard for convenience. This feature is entirely local and no clipboard data is sent to us or any third party. Please note that text in your clipboard may be accessible to other apps while it remains there.
 
 Because your text is processed entirely locally on your device, we receive **no text, content or usage data** from you.
 We only process personal data in the cases described below: for in-app purchases (transaction information from Google or Apple) and when you contact us by email.
 
-## Device Backups
+## Device Backups {#backups}
 The app saves your settings, conversion history and favorites only locally on your device.
 If you have enabled your device's system backup (e.g. Google backup on Android or iCloud Backup on iOS), the operating system may include this data in your backups, store it with Google or Apple, and restore it on a new device.
 The app itself does not send any data for this purpose. These backups are managed by Google or Apple under their own privacy policies, and we have **no access** to them.
 You can turn off backups at any time in your device settings.
+
+For more information about how Google processes backups, please refer to [Google’s Privacy Policy](https://policies.google.com/privacy).
+For more information about how Apple processes iCloud backups, please refer to [Apple’s Privacy Policy](https://www.apple.com/legal/privacy/).
 
 ## No Account, No Ads, No Tracking
 - **No account required**: You can use Cyrillic Latin Transliterator without signing up or logging in.

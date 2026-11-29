@@ -15,19 +15,25 @@ Autriche
 
 ## Traitement des données
 Cyrillique Latin Translittérer fonctionne **entièrement sur votre appareil**.  
-Tous les textes saisis et les résultats convertis restent locaux. L’application elle-même **ne les transmet jamais** à nous ni à des tiers (pour les sauvegardes effectuées par le système d’exploitation de votre appareil, voir « Sauvegardes de l’appareil » ci-dessous).  
+Tous les textes saisis et les résultats convertis restent locaux. L’application elle-même **ne les transmet jamais** à nous ni à des tiers (pour les sauvegardes effectuées par le système d’exploitation de votre appareil, voir [Sauvegardes de l’appareil](#backups)).  
 Nous n’avons **aucun accès** à vos textes ou à vos données d’utilisation.
+
+Vous pouvez à tout moment supprimer des entrées individuelles de votre historique de conversions et retirer des favoris dans l’application. La désinstallation de l’application supprime toutes les données qu’elle a enregistrées sur votre appareil.  
+Les copies contenues dans des sauvegardes déjà créées ne sont pas concernées ; vous pouvez les gérer dans les réglages de votre appareil (par exemple dans les réglages de sauvegarde Google ou iCloud).
 
 Cyrillique Latin Translittérer peut, de manière optionnelle, copier le texte converti dans le presse-papiers de votre appareil pour plus de commodité. Cette fonctionnalité est entièrement locale et aucune donnée du presse-papiers n’est transmise à nous ou à des tiers. Veuillez noter que le texte contenu dans le presse-papiers peut être accessible à d’autres applications tant qu’il y reste.
 
 Puisque vos textes sont traités entièrement en local sur votre appareil, nous **ne recevons de votre part aucun texte, contenu ni donnée d’utilisation**.  
 Nous ne traitons des données personnelles que dans les cas décrits ci-dessous : lors d’achats intégrés (informations de transaction fournies par Google ou Apple) et lorsque vous nous contactez par e-mail.
 
-## Sauvegardes de l’appareil
+## Sauvegardes de l’appareil {#backups}
 L’application enregistre vos paramètres, votre historique de conversions et vos favoris uniquement en local sur votre appareil.  
 Si vous avez activé la sauvegarde système de votre appareil (par exemple la sauvegarde Google sur Android ou la sauvegarde iCloud sur iOS), le système d’exploitation peut inclure ces données dans vos sauvegardes, les stocker chez Google ou Apple et les restaurer sur un nouvel appareil.  
 L’application elle-même ne transmet aucune donnée à cette fin. Ces sauvegardes sont gérées par Google ou Apple conformément à leurs propres politiques de confidentialité, et nous n’y avons **aucun accès**.  
 Vous pouvez désactiver les sauvegardes à tout moment dans les réglages de votre appareil.
+
+Pour plus d’informations sur la manière dont Google traite les sauvegardes, veuillez consulter la [politique de confidentialité de Google](https://policies.google.com/privacy).  
+Pour plus d’informations sur la manière dont Apple traite les sauvegardes iCloud, veuillez consulter la [politique de confidentialité d’Apple](https://www.apple.com/legal/privacy/).
 
 ## Pas de compte, pas de publicité, pas de suivi
 - **Aucun compte requis** : Vous pouvez utiliser Cyrillique Latin Translittérer sans vous inscrire ni vous connecter.

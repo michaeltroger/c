@@ -15,19 +15,25 @@ Kürnbergblick 1/2
 
 ## Tratamento de dados
 O Cirílico Latino Transliterador funciona **inteiramente no seu dispositivo**.  
-Todo o texto inserido e os resultados convertidos permanecem localmente. A própria aplicação **nunca os envia** para nós nem para terceiros (sobre as cópias de segurança feitas pelo sistema operativo do seu dispositivo, consulte «Cópias de segurança do dispositivo» abaixo).  
+Todo o texto inserido e os resultados convertidos permanecem localmente. A própria aplicação **nunca os envia** para nós nem para terceiros (sobre as cópias de segurança feitas pelo sistema operativo do seu dispositivo, consulte [Cópias de segurança do dispositivo](#backups)).  
 Não temos **qualquer acesso** ao seu texto ou aos seus dados de utilização.
+
+Pode eliminar entradas individuais do histórico de conversões e remover favoritos na aplicação a qualquer momento. Ao desinstalar a aplicação, são eliminados todos os dados que esta guardou no seu dispositivo.  
+As cópias contidas em cópias de segurança já criadas não são afetadas; pode geri-las nas definições do seu dispositivo (por exemplo, nas definições de cópia de segurança do Google ou do iCloud).
 
 O Cirílico Latino Transliterador pode, opcionalmente, copiar o texto convertido para a área de transferência do seu dispositivo para maior comodidade. Esta funcionalidade é totalmente local e nenhum dado da área de transferência é enviado para nós ou para terceiros. Note que o texto presente na área de transferência pode estar acessível a outras aplicações enquanto ali permanecer.
 
 Como o seu texto é processado inteiramente de forma local no seu dispositivo, **não recebemos de si textos, conteúdos nem dados de utilização**.  
 Só tratamos dados pessoais nos casos descritos abaixo: em compras na aplicação (informações de transação fornecidas pelo Google ou pela Apple) e quando nos contacta por e-mail.
 
-## Cópias de segurança do dispositivo
+## Cópias de segurança do dispositivo {#backups}
 A aplicação guarda as suas definições, o histórico de conversões e os favoritos apenas localmente no seu dispositivo.  
 Se tiver ativado a cópia de segurança do sistema do seu dispositivo (por exemplo, a cópia de segurança do Google no Android ou a cópia de segurança do iCloud no iOS), o sistema operativo pode incluir estes dados nas suas cópias de segurança, armazená-los no Google ou na Apple e restaurá-los num novo dispositivo.  
 A própria aplicação não envia quaisquer dados para este fim. Estas cópias de segurança são geridas pelo Google ou pela Apple de acordo com as respetivas políticas de privacidade, e não temos **qualquer acesso** a elas.  
 Pode desativar as cópias de segurança a qualquer momento nas definições do seu dispositivo.
+
+Para mais informações sobre como o Google processa as cópias de segurança, consulte a [Política de Privacidade do Google](https://policies.google.com/privacy).  
+Para mais informações sobre como a Apple processa as cópias de segurança do iCloud, consulte a [Política de Privacidade da Apple](https://www.apple.com/legal/privacy/).
 
 ## Sem conta, publicidade ou rastreamento
 - **Não é necessária uma conta**: Pode usar o Cirílico Latino Transliterador sem se registar nem iniciar sessão.

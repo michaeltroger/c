@@ -15,19 +15,25 @@ Austria
 
 ## Tratamiento de datos
 Cirílico Latino Transliterador funciona **completamente en tu dispositivo**.  
-Todo el texto introducido y los resultados convertidos permanecen localmente. La propia aplicación **nunca los envía** a nosotros ni a terceros (sobre las copias de seguridad realizadas por el sistema operativo de tu dispositivo, consulta «Copias de seguridad del dispositivo» más abajo).  
+Todo el texto introducido y los resultados convertidos permanecen localmente. La propia aplicación **nunca los envía** a nosotros ni a terceros (sobre las copias de seguridad realizadas por el sistema operativo de tu dispositivo, consulta [Copias de seguridad del dispositivo](#backups)).  
 No tenemos **ningún acceso** a tu texto ni a tus datos de uso.
+
+Puedes eliminar entradas individuales de tu historial de conversiones y quitar favoritos en la aplicación en cualquier momento. Al desinstalar la aplicación se eliminan todos los datos que ha guardado en tu dispositivo.  
+Las copias incluidas en copias de seguridad ya creadas no se ven afectadas; puedes gestionarlas en los ajustes de tu dispositivo (por ejemplo, en los ajustes de copia de seguridad de Google o de iCloud).
 
 Cirílico Latino Transliterador puede copiar opcionalmente el texto convertido al portapapeles de tu dispositivo para mayor comodidad. Esta función es totalmente local y no se envían datos del portapapeles a nosotros ni a terceros. Ten en cuenta que el texto en el portapapeles puede ser accesible para otras aplicaciones mientras permanezca allí.
 
 Dado que tu texto se procesa íntegramente de forma local en tu dispositivo, **no recibimos de ti textos, contenidos ni datos de uso**.  
 Solo tratamos datos personales en los casos descritos a continuación: en las compras dentro de la app (información de transacciones de Google o Apple) y cuando nos contactas por correo electrónico.
 
-## Copias de seguridad del dispositivo
+## Copias de seguridad del dispositivo {#backups}
 La aplicación guarda tus ajustes, tu historial de conversiones y tus favoritos únicamente de forma local en tu dispositivo.  
 Si has activado la copia de seguridad del sistema de tu dispositivo (por ejemplo, la copia de seguridad de Google en Android o la copia de seguridad de iCloud en iOS), el sistema operativo puede incluir estos datos en tus copias de seguridad, almacenarlos en Google o Apple y restaurarlos en un dispositivo nuevo.  
 La propia aplicación no envía ningún dato con este fin. Estas copias de seguridad las gestionan Google o Apple conforme a sus propias políticas de privacidad, y no tenemos **ningún acceso** a ellas.  
 Puedes desactivar las copias de seguridad en cualquier momento en los ajustes de tu dispositivo.
+
+Para más información sobre cómo Google procesa las copias de seguridad, consulta la [Política de Privacidad de Google](https://policies.google.com/privacy).  
+Para más información sobre cómo Apple procesa las copias de seguridad de iCloud, consulta la [Política de Privacidad de Apple](https://www.apple.com/legal/privacy/).
 
 ## Sin cuenta, anuncios ni seguimiento
 - **No se necesita una cuenta**: Puedes usar Cirílico Latino Transliterador sin registrarte ni iniciar sesión.

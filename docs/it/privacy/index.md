@@ -15,19 +15,25 @@ Austria
 
 ## Trattamento dei dati
 Cirillico Latino Traslitterare funziona **interamente sul tuo dispositivo**.  
-Tutti i testi inseriti e i risultati convertiti rimangono locali. L’app stessa **non li invia mai** a noi né a terze parti (per i backup eseguiti dal sistema operativo del tuo dispositivo, vedi «Backup del dispositivo» più sotto).  
+Tutti i testi inseriti e i risultati convertiti rimangono locali. L’app stessa **non li invia mai** a noi né a terze parti (per i backup eseguiti dal sistema operativo del tuo dispositivo, vedi [Backup del dispositivo](#backups)).  
 Non abbiamo **alcun accesso** ai tuoi testi o ai dati di utilizzo.
+
+Puoi eliminare in qualsiasi momento singole voci dalla cronologia delle conversioni e rimuovere i preferiti nell’app. Disinstallando l’app vengono eliminati tutti i dati che ha salvato sul tuo dispositivo.  
+Le copie contenute nei backup già creati non sono interessate; puoi gestirle nelle impostazioni del tuo dispositivo (ad esempio nelle impostazioni di backup di Google o di iCloud).
 
 Cirillico Latino Traslitterare può opzionalmente copiare il testo convertito negli appunti del tuo dispositivo per maggiore comodità. Questa funzione è completamente locale e nessun dato degli appunti viene inviato a noi o a terze parti. Tieni presente che il testo presente negli appunti potrebbe essere accessibile ad altre app finché rimane lì.
 
 Poiché i tuoi testi vengono elaborati interamente in locale sul tuo dispositivo, **non riceviamo da te testi, contenuti né dati di utilizzo**.  
 Trattiamo dati personali solo nei casi descritti di seguito: per gli acquisti in-app (informazioni sulle transazioni fornite da Google o Apple) e quando ci contatti via e-mail.
 
-## Backup del dispositivo
+## Backup del dispositivo {#backups}
 L’app salva le tue impostazioni, la cronologia delle conversioni e i preferiti esclusivamente in locale sul tuo dispositivo.  
 Se hai attivato il backup di sistema del tuo dispositivo (ad esempio il backup di Google su Android o il backup di iCloud su iOS), il sistema operativo può includere questi dati nei tuoi backup, archiviarli presso Google o Apple e ripristinarli su un nuovo dispositivo.  
 L’app stessa non invia alcun dato a questo scopo. Questi backup sono gestiti da Google o Apple secondo le loro informative sulla privacy e noi non abbiamo **alcun accesso** ad essi.  
 Puoi disattivare i backup in qualsiasi momento nelle impostazioni del tuo dispositivo.
+
+Per maggiori informazioni su come Google tratta i backup, consulta la [Privacy Policy di Google](https://policies.google.com/privacy).  
+Per maggiori informazioni su come Apple tratta i backup di iCloud, consulta la [Privacy Policy di Apple](https://www.apple.com/legal/privacy/).
 
 ## Nessun account, nessuna pubblicità, nessun tracciamento
 - **Non è necessario un account**: Puoi usare Cirillico Latino Traslitterare senza registrarti né accedere.
