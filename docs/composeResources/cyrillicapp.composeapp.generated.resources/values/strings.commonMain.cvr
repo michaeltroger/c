@@ -161,6 +161,14 @@ string|text_field_action_clear|Q2xlYXI=
 string|text_field_action_copy|Q29weQ==
 string|text_field_action_paste|UGFzdGU=
 string|text_field_action_share|U2hhcmU=
+string|top_bar_action_back|QmFjaw==
+string|top_bar_action_choose_transliteration|Q2hvb3NlIHRyYW5zbGl0ZXJhdGlvbg==
+string|top_bar_action_close|Q2xvc2U=
+string|top_bar_action_edit_custom_alphabet|RWRpdCBjdXN0b20gYWxwaGFiZXQ=
+string|top_bar_action_enter_fullscreen|RW50ZXIgZnVsbHNjcmVlbg==
+string|top_bar_action_exit_fullscreen|RXhpdCBmdWxsc2NyZWVu
+string|top_bar_action_use_single_field|VXNlIHNpbmdsZS1maWVsZCBsYXlvdXQ=
+string|top_bar_action_use_two_fields|VXNlIHR3by1maWVsZCBsYXlvdXQ=
 string|transliteration_changed_show_conversion_map|U2hvdyBjb252ZXJzaW9uIG1hcA==
 string|transliteration_changed_snackbar|VHJhbnNsaXRlcmF0aW9uIGNoYW5nZWQgdG8gJTEkcw==
 string|transliteration_language_belarusian|QmVsYXJ1c2lhbg==
