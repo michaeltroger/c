@@ -50,6 +50,9 @@ Kaufdaten werden von Google und Apple nach deren eigenen Datenschutzbestimmungen
 Weitere Informationen zur Verarbeitung Ihrer Zahlungsdaten durch Google finden Sie in der [Datenschutzerklärung von Google](https://policies.google.com/privacy).  
 Weitere Informationen zur Verarbeitung Ihrer Zahlungsdaten durch Apple finden Sie in der [Datenschutzerklärung von Apple](https://www.apple.com/legal/privacy/).
 
+## Website
+Informationen zur Verarbeitung von Daten auf der Website cyrillic.app finden Sie in der [Datenschutzerklärung von michaeltroger.com](https://michaeltroger.com/de/privacy/).
+
 ## Kontaktaufnahme
 Wenn Sie uns per E-Mail kontaktieren, verwenden wir Ihre E-Mail-Adresse und den Inhalt Ihrer Nachricht ausschließlich zur Beantwortung Ihrer Anfrage
 (Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO, wenn sich Ihre Anfrage auf einen Kauf bezieht, ansonsten Art. 6 Abs. 1 lit. f DSGVO – unser berechtigtes Interesse an der Beantwortung von Anfragen).

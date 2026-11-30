@@ -50,6 +50,9 @@ Les données d’achat sont traitées par Google et Apple conformément à leurs
 Pour plus d’informations sur la manière dont Google traite vos données de paiement, veuillez consulter la [politique de confidentialité de Google](https://policies.google.com/privacy).  
 Pour plus d’informations sur la manière dont Apple traite vos données de paiement, veuillez consulter la [politique de confidentialité d’Apple](https://www.apple.com/legal/privacy/).
 
+## Site web
+Pour en savoir plus sur le traitement des données sur le site cyrillic.app, consultez la [politique de confidentialité de michaeltroger.com](https://michaeltroger.com/fr/privacy/).
+
 ## Nous contacter
 Si vous nous contactez par e-mail, nous utilisons votre adresse e-mail et le contenu de votre message uniquement pour répondre à votre demande
 (base juridique : art. 6, par. 1, point b) du RGPD si votre demande concerne un achat, sinon art. 6, par. 1, point f) du RGPD – notre intérêt légitime à répondre aux demandes).
